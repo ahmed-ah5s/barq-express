@@ -1,0 +1,5 @@
+USE barq_express_db;
+-- Run ONCE
+CREATE TABLE payout_accounts (id INT AUTO_INCREMENT PRIMARY KEY, user_id INT NOT NULL, nickname VARCHAR(50), provider VARCHAR(50) NOT NULL,
+  title VARCHAR(100) NOT NULL, number VARCHAR(30) NOT NULL, iban VARCHAR(34), INDEX (user_id));
+ALTER TABLE wallet_tx ADD COLUMN method VARCHAR(10) NULL, ADD COLUMN payout VARCHAR(255) NULL, ADD COLUMN agent_note VARCHAR(100) NULL;

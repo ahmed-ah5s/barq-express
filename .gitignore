@@ -1,0 +1,7 @@
+includes/config_mail.php
+assets/uploads/*
+assets/image_users/*
+assets/images/profile_*
+!**/.htaccess
+*.zip
+*backup*.sql

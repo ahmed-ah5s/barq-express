@@ -1,0 +1,23 @@
+body,.auth-body,.user-page-body{background:#fff!important;color:#111}
+.btn-primary{background:#005c4b!important;border-radius:14px!important;border:0!important}
+.sidebar,.brand-side{background:#005c4b!important}
+.card,.split-card{border-radius:20px!important}
+input,select{border-radius:12px!important}
+a{color:#00755f}.sidebar a{color:#fff}
+.hello{font-size:1.4rem;font-weight:700;margin:8px 0}.hello small{display:block;color:#888;font-size:.9rem;font-weight:400}
+.account{background:linear-gradient(135deg,#005c4b,#008f75);color:#fff;border-radius:24px;padding:24px;max-width:520px}
+.account h2{color:#fff;font-size:2rem;margin:12px 0}
+.acts{display:flex;gap:10px}.acts a{flex:1;text-align:center;color:#fff;background:rgba(255,255,255,.15);border-radius:12px;padding:12px;text-decoration:none}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:520px}
+.grid4 a{text-align:center;color:#111;text-decoration:none;font-size:.8rem}
+.grid4 i{display:flex;align-items:center;justify-content:center;width:60px;height:60px;margin:0 auto 6px;border-radius:18px;background:#eef4f2;color:#005c4b;font-size:1.4rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #eee;max-width:520px;color:#111!important;text-decoration:none}
+.row i{width:44px;height:44px;line-height:44px;text-align:center;border-radius:12px;background:#eef4f2;color:#005c4b}
+.row span{flex:1}
+html.dark body,html.dark .card,html.dark .split-card,html.dark .form-side,html.dark .main-content{background:#121816!important;color:#eee!important}
+html.dark .row,html.dark .grid4 a,html.dark .hello,html.dark h2,html.dark h3{color:#eee!important}
+
+.main-content h2,.main-content h3{color:#14201d!important;text-shadow:none!important}
+.main-content .account h2{color:#fff!important}
+html.dark .main-content h2,html.dark .main-content h3{color:#eee!important}
+.main-content .input-group input[name=note]{width:100%;box-sizing:border-box;padding:12px;border:1px solid #ddd}
